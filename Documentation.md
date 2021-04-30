@@ -1,3 +1,5 @@
+![](https://github.com/the-unknown-code/vue-skeleton/blob/develop/static/images/vue-skeleton-logo.png?raw=true)
+
 # Table of Contents
 
 1. [Installation](#installation)
