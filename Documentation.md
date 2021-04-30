@@ -1,3 +1,10 @@
 # Table of Contents
 
 1. Installation
+
+
+## Installation
+***
+`git clone https://github.com/the-unknown-code/vue-skeleton.git`
+
+
