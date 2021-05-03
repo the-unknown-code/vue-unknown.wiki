@@ -17,3 +17,6 @@ After cloning the repo run `yarn` in the project root to get started
 * `yarn preview`: Preview the latest build
 * `yarn prettify`: Runs [Prettier](https://prettier.io/) 
 * `yarn analyze`: Analyze the distribution build using [Webpack Bundle Analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer)
+
+
+_Work in progress_
