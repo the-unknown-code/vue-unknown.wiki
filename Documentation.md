@@ -1,4 +1,4 @@
-![](https://github.com/the-unknown-code/vue-skeleton/blob/main/static/images/vue-skeleton-logo-xs.png?raw=true)
+![](https://github.com/the-unknown-code/vue-unknown/blob/develop/static/images/vue-unknown-logo.png?raw=true)
 
 # Table of Contents
 
